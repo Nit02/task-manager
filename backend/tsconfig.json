@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "commonjs",
+    "target": "es2019",
+    "types": ["node"],
+    "esModuleInterop": true,
+    "strict": true,
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "prisma"],
+}
